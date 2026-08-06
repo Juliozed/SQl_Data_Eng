@@ -1,7 +1,7 @@
 SELECT 
     *
 FROM
-    company_dim
+    company_dim_test_git
 WHERE
     name in ('Facebook', 'Meta');
 
