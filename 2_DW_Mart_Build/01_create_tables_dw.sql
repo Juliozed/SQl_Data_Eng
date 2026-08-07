@@ -1,5 +1,4 @@
 -- Step 1: DW - Crate Star schema tables
--- we're going in order by what luke did in his diagram 
 
 DROP TABLE IF EXISTS skills_job_dim;
 DROP TABLE IF EXISTS job_postings_fact;
